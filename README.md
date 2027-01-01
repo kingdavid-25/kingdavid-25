@@ -1,8 +1,8 @@
 # Hi, I'm King David 👋
 
-**Aspiring Frontend Developer | Computer Engineering Student | Exploring AI Automation**
+**Software Engineer | Full-Stack Developer | Computer Engineering Student**
 
-I’m learning by building practical projects and improving my skills in web development. I’m especially interested in creating useful, accessible web experiences and exploring how AI and automation can solve everyday problems.
+I’m developing my skills across frontend and backend technologies by building practical projects. I’m interested in creating useful software, accessible web experiences, and applying AI and automation to real-world problems.
 
 ## What I'm Learning
 
