@@ -2,12 +2,13 @@
 
 **Software Engineer | Full-Stack Developer | Computer Engineering Student**
 
-I’m developing my skills across frontend and backend technologies by building practical projects. I’m interested in creating useful software, accessible web experiences, and applying AI and automation to real-world problems.
+I’m a learning software engineer building full-stack development skills through practical projects. I’m interested in creating useful software, accessible web experiences, and applying AI and automation to real-world problems.
 
 ## What I'm Learning
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Tools & frameworks:** Bootstrap, Git, GitHub
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap
+- **Development tools:** Git, GitHub, VS Code
+- **Growing into:** Backend development, databases, APIs, and full-stack application development
 - **Exploring:** AI tools and workflow automation
 
 ## Selected Projects
@@ -18,8 +19,8 @@ I’m developing my skills across frontend and backend technologies by building 
 
 ## Current Focus
 
-- Strengthening my HTML, CSS, and JavaScript fundamentals.
-- Building and documenting practical frontend projects.
+- Developing stronger frontend and backend engineering skills.
+- Building, testing, and documenting practical full-stack projects.
 - Learning how to use AI and automation in real-world workflows.
 
 ## Connect
