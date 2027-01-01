@@ -2,31 +2,34 @@
 
 **Software Engineer | Full-Stack Developer | Computer Engineering Student**
 
-I’m a learning software engineer building full-stack development skills through practical projects. I’m interested in creating useful software, accessible web experiences, and applying AI and automation to real-world problems.
+I build practical web applications and enjoy turning ideas into useful software. I'm continuously improving across frontend and backend development, with an interest in clean user experiences, reliable application architecture, and AI-powered automation.
 
-## What I'm Learning
+## Technologies
 
 - **Frontend:** HTML, CSS, JavaScript, Bootstrap
-- **Development tools:** Git, GitHub, VS Code
-- **Growing into:** Backend development, databases, APIs, and full-stack application development
-- **Exploring:** AI tools and workflow automation
+- **Backend & data:** Firebase Authentication, Cloud Firestore, Firebase Storage
+- **Tools:** Git, GitHub, VS Code
+- **Exploring:** APIs, backend architecture, and AI automation
 
-## Selected Projects
+## Featured Projects
 
-- [LAU CampusRoof](https://github.com/kingdavid-25/LAU-CampusRoof) — A Firebase-backed student-accommodation web application concept. [Live demo](https://lau-campusroof-git-main-kingdavid-25s-projects.vercel.app).
-- [Web.dev Mockup](https://github.com/kingdavid-25/WEB.DEV-MOCKUP) — A frontend recreation of a web-development resource website. [Live demo](https://web-dev-mockup-zpnd-git-main-kingdavid-25s-projects.vercel.app).
-- [First Project](https://github.com/kingdavid-25/First-project) — A Bootstrap-based creative-platform landing page mockup. [Live demo](https://first-project-git-main-kingdavid-25s-projects.vercel.app).
+- **[LAU CampusRoof](https://github.com/kingdavid-25/LAU-CampusRoof)** — Student accommodation web application concept for the LAUTECH community, using Firebase. [Live demo](https://lau-campusroof-git-main-kingdavid-25s-projects.vercel.app)
+- **[Web.dev Mockup](https://github.com/kingdavid-25/WEB.DEV-MOCKUP)** — Frontend recreation of a web-development resource website. [Live demo](https://web-dev-mockup-zpnd-git-main-kingdavid-25s-projects.vercel.app)
+- **[First Project](https://github.com/kingdavid-25/First-project)** — Bootstrap-based creative-platform landing page mockup. [Live demo](https://first-project-git-main-kingdavid-25s-projects.vercel.app)
 
-## Current Focus
+## Currently Focused On
 
-- Developing stronger frontend and backend engineering skills.
-- Building, testing, and documenting practical full-stack projects.
-- Learning how to use AI and automation in real-world workflows.
+- Building and improving full-stack applications.
+- Writing maintainable code and documenting projects clearly.
+- Strengthening my backend, database, and API development skills.
+- Exploring practical AI and workflow automation.
 
-## Connect
+## Connect With Me
 
+- **LinkedIn:** [Akinola David](https://www.linkedin.com/in/akinola-david-328363271)
+- **X:** [@kingdaveed25](https://twitter.com/kingdaveed25)
 - **GitHub:** [@kingdavid-25](https://github.com/kingdavid-25)
 
 ---
 
-**Learn continuously. Build practically. Improve consistently.**
+*Building consistently. Learning continuously. Shipping useful software.*
