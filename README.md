@@ -13,9 +13,9 @@ I’m a learning software engineer building full-stack development skills throug
 
 ## Selected Projects
 
-- [LAU CampusRoof](https://github.com/kingdavid-25/LAU-CampusRoof) — A student-accommodation website concept for the LAUTECH community.
-- [Web.dev Mockup](https://github.com/kingdavid-25/WEB.DEV-MOCKUP) — A frontend practice project recreating a web-development website layout.
-- [First Project](https://github.com/kingdavid-25/First-project) — A Bootstrap-based creative-platform landing page mockup.
+- [LAU CampusRoof](https://github.com/kingdavid-25/LAU-CampusRoof) — A Firebase-backed student-accommodation web application concept. [Live demo](https://lau-campusroof-mq2frrdzn-kingdavid-25s-projects.vercel.app).
+- [Web.dev Mockup](https://github.com/kingdavid-25/WEB.DEV-MOCKUP) — A frontend recreation of a web-development resource website. [Live demo](https://web-dev-mockup-zpnd-kaylgyog9-kingdavid-25s-projects.vercel.app).
+- [First Project](https://github.com/kingdavid-25/First-project) — A Bootstrap-based creative-platform landing page mockup. [Live demo](https://first-project-af1unygq7-kingdavid-25s-projects.vercel.app).
 
 ## Current Focus
 
