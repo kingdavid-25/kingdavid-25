@@ -14,7 +14,7 @@ I’m learning by building practical projects and improving my skills in web dev
 
 - [LAU CampusRoof](https://github.com/kingdavid-25/LAU-CampusRoof) — A student-accommodation website concept for the LAUTECH community.
 - [Web.dev Mockup](https://github.com/kingdavid-25/WEB.DEV-MOCKUP) — A frontend practice project recreating a web-development website layout.
-- [First Project](https://github.com/kingdavid-25/First-project) — An early hands-on web development project.
+- [First Project](https://github.com/kingdavid-25/First-project) — A Bootstrap-based creative-platform landing page mockup.
 
 ## Current Focus
 
